@@ -1,13 +1,13 @@
 <?php
 /*
 Plugin Name: Custom Base Terms
-Version: 1.0.2.2
+Version: 1.0.2.3
 Plugin URI: https://wordpress.org/plugins/custom-base-terms/
 Description: With Custom Base Terms you can create a custom structures for URLs in author, search, comments and page. Created from <a href="https://profiles.wordpress.org/jfarthing84/" target="_blank">Jeff Farthing</a> <a href="https://wordpress.org/plugins/custom-author-base/" target="_blank"><strong>Custom Author Base</strong></a> plugin.
 Author: Art Project Group
 Author URI: https://artprojectgroup.es/
 Requires at least: 2.7
-Tested up to: 7.2
+Tested up to: 6.2
 
 Text Domain: custom-base-terms
 Domain Path: /languages
@@ -29,8 +29,8 @@ define( 'DIRECCION_custom_base_terms', plugin_basename( __FILE__ ) );
 $custom_base_terms = array( 	
 	'plugin'		=> 'Custom Base Terms', 
 	'plugin_uri'	=> 'custom-base-terms', 
+	'donacion' 		=> 'https://artprojectgroup.es/tienda/donacion',
 	'soporte' 		=> 'https://artprojectgroup.es/tienda/soporte-tecnico',
-	'soporte' 		=> 'https://artprojectgroup.es/tienda/ticket-de-soporte',
 	'plugin_url' 	=> 'https://artprojectgroup.es/plugins-para-wordpress/custom-base-terms', 
 	'ajustes'		=> 'options-permalink.php', 
 	'puntuacion' 	=> 'https://wordpress.org/support/view/plugin-reviews/custom-base-terms'
