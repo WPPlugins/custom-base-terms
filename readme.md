@@ -9,10 +9,9 @@ Tags: permalinks, author, search, comments, pagination
 Requires at least: 5.0
 
 Tested up to: 7.2
-
 Requires PHP: 7.4
 
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 
 License: GNU General Public License v3 or later
 
@@ -52,6 +51,8 @@ Modifique las estructuras personalizadas en las URLs para autor, búsqueda, come
 En nuestro sitio web oficial puede obtener más información sobre [**Custom Base Terms**](https://artprojectgroup.es/plugins-para-wordpress/custom-base-terms). 
 
 Tienes la [documentación completa](https://artprojectgroup.es/documentacion/custom-base-terms), con cada campo explicado uno a uno.
+
+Y puedes probarlo ya en la [demo](https://demos.artprojectgroup.es/custom-base-terms/): un WordPress completo que se abre en tu propio navegador, con el plugin ya instalado y configurado.
 
 ### Comentarios
 
@@ -94,6 +95,10 @@ Si necesitas ayuda para configurar o instalar **Custom Base Terms**, **Art Proje
 *En ningún caso **Art Project Group** proporciona ningún tipo de soporte técnico gratuito.*
 
 ## Changelog
+
+### 1.2.1
+
+- Los enlaces a la web, a la documentación, a la donación y al soporte se abren en el idioma de quien mira la pantalla.
 
 ### 1.2.0
 
